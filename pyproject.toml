@@ -1,0 +1,16 @@
+[project]
+name = "comfyui-outpaintdirectional"
+version = "1.0.0"
+description = "Directional Canvas Placement & Outpainting Tools for ComfyUI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "hyukudan" }
+]
+dependencies = [
+    "torch>=2.0.0"
+]
+
+[project.urls]
+Repository = "https://github.com/hyukudan/ComfyUI-OutpaintDirectional"
