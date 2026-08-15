@@ -30,7 +30,7 @@ class OutpaintDirectionSelector:
             }
         }
 
-    RETURN_TYPES = ("COMBO", "FLOAT")
+    RETURN_TYPES = ("*", "FLOAT")
     RETURN_NAMES = ("direction", "custom_bias")
     FUNCTION = "get_direction"
     CATEGORY = "image/outpainting"
